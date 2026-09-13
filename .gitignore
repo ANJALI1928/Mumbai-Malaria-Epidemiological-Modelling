@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Local research/reference checkout; not authored as part of this project.
+humidity_malaria/
+
+# Temporary article-review artifacts.
+tmp_article_page*.png
+tmp_mumbai_article.pdf
+article_images/

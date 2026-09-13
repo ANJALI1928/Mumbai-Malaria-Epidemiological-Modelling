@@ -1,0 +1,13 @@
+{
+  "training_years": [2012, 2021],
+  "test_years": [2022, 2023],
+  "seed": 20230331,
+  "chains": 4,
+  "burn": 2000,
+  "draws": 4000,
+  "thin": 4,
+  "model": "hierarchical negative-binomial log-linear trend",
+  "primary_anomaly_policy": "retain all published observations",
+  "sensitivity_anomaly_policy": "exclude A ward in 2022"
+}
+

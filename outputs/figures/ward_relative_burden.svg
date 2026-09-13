@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="728">
+<rect width="100%" height="100%" fill="white"/>
+<text x="120" y="28" font-family="Arial" font-size="20" font-weight="bold">Ward relative burden: posterior median and 95% interval</text>
+<line x1="455.4" y1="48" x2="455.4" y2="700" stroke="#777" stroke-dasharray="4 4"/>
+<text x="108" y="59" text-anchor="end" font-family="Arial" font-size="12">F/S</text>
+<line x1="732.5" y1="55" x2="870.0" y2="55" stroke="#1967d2" stroke-width="2"/>
+<circle cx="798.3" cy="55" r="4" fill="#1967d2"/>
+<text x="108" y="86" text-anchor="end" font-family="Arial" font-size="12">G/S</text>
+<line x1="612.8" y1="82" x2="755.0" y2="82" stroke="#1967d2" stroke-width="2"/>
+<circle cx="681.9" cy="82" r="4" fill="#1967d2"/>
+<text x="108" y="113" text-anchor="end" font-family="Arial" font-size="12">A</text>
+<line x1="587.0" y1="109" x2="723.9" y2="109" stroke="#1967d2" stroke-width="2"/>
+<circle cx="653.5" cy="109" r="4" fill="#1967d2"/>
+<text x="108" y="140" text-anchor="end" font-family="Arial" font-size="12">E</text>
+<line x1="505.7" y1="136" x2="647.2" y2="136" stroke="#1967d2" stroke-width="2"/>
+<circle cx="570.8" cy="136" r="4" fill="#1967d2"/>
+<text x="108" y="167" text-anchor="end" font-family="Arial" font-size="12">G/N</text>
+<line x1="493.3" y1="163" x2="632.3" y2="163" stroke="#1967d2" stroke-width="2"/>
+<circle cx="558.4" cy="163" r="4" fill="#1967d2"/>
+<text x="108" y="194" text-anchor="end" font-family="Arial" font-size="12">K/E</text>
+<line x1="491.4" y1="190" x2="631.0" y2="190" stroke="#1967d2" stroke-width="2"/>
+<circle cx="557.4" cy="190" r="4" fill="#1967d2"/>
+<text x="108" y="221" text-anchor="end" font-family="Arial" font-size="12">K/W</text>
+<line x1="475.0" y1="217" x2="612.7" y2="217" stroke="#1967d2" stroke-width="2"/>
+<circle cx="541.5" cy="217" r="4" fill="#1967d2"/>
+<text x="108" y="248" text-anchor="end" font-family="Arial" font-size="12">F/N</text>
+<line x1="434.5" y1="244" x2="575.2" y2="244" stroke="#1967d2" stroke-width="2"/>
+<circle cx="501.2" cy="244" r="4" fill="#1967d2"/>
+<text x="108" y="275" text-anchor="end" font-family="Arial" font-size="12">P/S</text>
+<line x1="422.3" y1="271" x2="567.6" y2="271" stroke="#1967d2" stroke-width="2"/>
+<circle cx="490.3" cy="271" r="4" fill="#1967d2"/>
+<text x="108" y="302" text-anchor="end" font-family="Arial" font-size="12">L</text>
+<line x1="411.5" y1="298" x2="550.1" y2="298" stroke="#1967d2" stroke-width="2"/>
+<circle cx="478.7" cy="298" r="4" fill="#1967d2"/>
+<text x="108" y="329" text-anchor="end" font-family="Arial" font-size="12">M/E</text>
+<line x1="392.7" y1="325" x2="531.4" y2="325" stroke="#1967d2" stroke-width="2"/>
+<circle cx="459.7" cy="325" r="4" fill="#1967d2"/>
+<text x="108" y="356" text-anchor="end" font-family="Arial" font-size="12">C</text>
+<line x1="389.0" y1="352" x2="531.7" y2="352" stroke="#1967d2" stroke-width="2"/>
+<circle cx="455.9" cy="352" r="4" fill="#1967d2"/>
+<text x="108" y="383" text-anchor="end" font-family="Arial" font-size="12">H/W</text>
+<line x1="371.7" y1="379" x2="513.5" y2="379" stroke="#1967d2" stroke-width="2"/>
+<circle cx="437.6" cy="379" r="4" fill="#1967d2"/>
+<text x="108" y="410" text-anchor="end" font-family="Arial" font-size="12">H/E</text>
+<line x1="361.3" y1="406" x2="506.1" y2="406" stroke="#1967d2" stroke-width="2"/>
+<circle cx="430.0" cy="406" r="4" fill="#1967d2"/>
+<text x="108" y="437" text-anchor="end" font-family="Arial" font-size="12">P/N</text>
+<line x1="350.4" y1="433" x2="491.9" y2="433" stroke="#1967d2" stroke-width="2"/>
+<circle cx="418.0" cy="433" r="4" fill="#1967d2"/>
+<text x="108" y="464" text-anchor="end" font-family="Arial" font-size="12">N</text>
+<line x1="347.1" y1="460" x2="489.3" y2="460" stroke="#1967d2" stroke-width="2"/>
+<circle cx="415.1" cy="460" r="4" fill="#1967d2"/>
+<text x="108" y="491" text-anchor="end" font-family="Arial" font-size="12">S</text>
+<line x1="326.3" y1="487" x2="469.5" y2="487" stroke="#1967d2" stroke-width="2"/>
+<circle cx="394.8" cy="487" r="4" fill="#1967d2"/>
+<text x="108" y="518" text-anchor="end" font-family="Arial" font-size="12">D</text>
+<line x1="280.7" y1="514" x2="423.5" y2="514" stroke="#1967d2" stroke-width="2"/>
+<circle cx="349.0" cy="514" r="4" fill="#1967d2"/>
+<text x="108" y="545" text-anchor="end" font-family="Arial" font-size="12">R/C</text>
+<line x1="264.2" y1="541" x2="407.6" y2="541" stroke="#1967d2" stroke-width="2"/>
+<circle cx="332.5" cy="541" r="4" fill="#1967d2"/>
+<text x="108" y="572" text-anchor="end" font-family="Arial" font-size="12">R/S</text>
+<line x1="247.1" y1="568" x2="392.0" y2="568" stroke="#1967d2" stroke-width="2"/>
+<circle cx="315.5" cy="568" r="4" fill="#1967d2"/>
+<text x="108" y="599" text-anchor="end" font-family="Arial" font-size="12">M/W</text>
+<line x1="224.2" y1="595" x2="372.7" y2="595" stroke="#1967d2" stroke-width="2"/>
+<circle cx="293.8" cy="595" r="4" fill="#1967d2"/>
+<text x="108" y="626" text-anchor="end" font-family="Arial" font-size="12">T</text>
+<line x1="206.0" y1="622" x2="349.5" y2="622" stroke="#1967d2" stroke-width="2"/>
+<circle cx="275.3" cy="622" r="4" fill="#1967d2"/>
+<text x="108" y="653" text-anchor="end" font-family="Arial" font-size="12">R/N</text>
+<line x1="186.8" y1="649" x2="336.9" y2="649" stroke="#1967d2" stroke-width="2"/>
+<circle cx="258.9" cy="649" r="4" fill="#1967d2"/>
+<text x="108" y="680" text-anchor="end" font-family="Arial" font-size="12">B</text>
+<line x1="171.6" y1="676" x2="320.2" y2="676" stroke="#1967d2" stroke-width="2"/>
+<circle cx="241.5" cy="676" r="4" fill="#1967d2"/>
+</svg>

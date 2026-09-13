@@ -1,0 +1,50 @@
+[
+  {
+    "model": "sir",
+    "transmission_reduction": 0.1,
+    "total_cases": 9359.75026367562,
+    "cases_avoided": 4909.653772157939,
+    "peak_cases": 726.9217107200121,
+    "peak_reduction": 198.51413218634332
+  },
+  {
+    "model": "sir",
+    "transmission_reduction": 0.25,
+    "total_cases": 5454.299856159502,
+    "cases_avoided": 8815.104179674057,
+    "peak_cases": 494.0954340337973,
+    "peak_reduction": 431.34040887255816
+  },
+  {
+    "model": "sir",
+    "transmission_reduction": 0.5,
+    "total_cases": 2759.2241208771648,
+    "cases_avoided": 11510.179914956394,
+    "peak_cases": 385.86843101771905,
+    "peak_reduction": 539.5674118886363
+  },
+  {
+    "model": "seir",
+    "transmission_reduction": 0.1,
+    "total_cases": 13448.217032585886,
+    "cases_avoided": 1222.5063853653246,
+    "peak_cases": 707.5370751571348,
+    "peak_reduction": 81.60322833644568
+  },
+  {
+    "model": "seir",
+    "transmission_reduction": 0.25,
+    "total_cases": 11727.833188261046,
+    "cases_avoided": 2942.890229690165,
+    "peak_cases": 586.2600027638113,
+    "peak_reduction": 202.88030072976926
+  },
+  {
+    "model": "seir",
+    "transmission_reduction": 0.5,
+    "total_cases": 9141.123624260017,
+    "cases_avoided": 5529.599793691194,
+    "peak_cases": 442.20757273201906,
+    "peak_reduction": 346.93273076156146
+  }
+]

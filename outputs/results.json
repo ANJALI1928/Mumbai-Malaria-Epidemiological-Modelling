@@ -1,0 +1,43 @@
+{
+  "n_observations": 288,
+  "n_training": 240,
+  "n_test": 48,
+  "acceptance_by_chain": [
+    0.4074761904761905,
+    0.41023809523809524,
+    0.40613095238095237,
+    0.40836904761904763
+  ],
+  "max_rhat": 1.0020204626129385,
+  "annual_rate_ratio": {
+    "lower_95": 0.8811372030297698,
+    "median": 0.9037935503215616,
+    "upper_95": 0.9276579226950831
+  },
+  "test_metrics": {
+    "Bayesian hierarchical NB": {
+      "mae": 87.08333333333333,
+      "rmse": 327.01345856605553,
+      "coverage_95": 0.9375
+    },
+    "Last observation": {
+      "mae": 114.79166666666667,
+      "rmse": 330.6701528714075
+    },
+    "Ward training mean": {
+      "mae": 119.73750000000001,
+      "rmse": 316.6157285785615
+    }
+  },
+  "sensitivity_excluding_A_2022": {
+    "mae": 41.702127659574465,
+    "rmse": 65.98105788785142
+  },
+  "highest_relative_burden_wards": [
+    "F/S",
+    "G/S",
+    "A",
+    "E",
+    "G/N"
+  ]
+}
