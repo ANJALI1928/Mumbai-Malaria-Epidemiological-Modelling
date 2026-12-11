@@ -32,6 +32,8 @@ def _gammaln(z: np.ndarray) -> np.ndarray:
 
 def nb_logpmf(y: np.ndarray, mu: np.ndarray, phi: float) -> np.ndarray:
     """NB2 log PMF with variance mu + mu^2 / phi."""
+    y = np.asarray(y, dtype=float)
+    mu = np.asarray(mu, dtype=float)
     return (
         _gammaln(y + phi) - _gammaln(np.full_like(y, phi))
         - _gammaln(y + 1.0) + phi * (math.log(phi) - np.log(phi + mu))
@@ -90,7 +92,9 @@ class HierarchicalNB:
         ward_idx = np.asarray(ward_idx, dtype=int)
         years = np.asarray(years, dtype=float)
         dim = 4 + self.n_wards
-        kept = draws // thin
+        if chains < 1 or burn < 0 or draws < 1 or thin < 1:
+            raise ValueError("Invalid sampling configuration")
+        kept = (draws + thin - 1) // thin
         all_draws = np.empty((chains, kept, dim))
         accepts = np.zeros(chains)
 
