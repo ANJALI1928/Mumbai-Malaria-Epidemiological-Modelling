@@ -1,0 +1,4 @@
+# Exact versions observed in successful Linux Python 3.11 CI run 48871182098
+coverage==7.18.0
+numpy==2.4.6
+ruff==0.17.7
