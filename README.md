@@ -12,6 +12,26 @@ administrative wards from 2012–2023, how persistent were ward differences,
 and does a Bayesian hierarchical count model predict later years better than
 simple empirical baselines?
 
+## Results at a glance
+
+The checked-in [analysis report](outputs/REPORT.md) covers 288 ward-year observations, with 2012–2021 used for fitting and 2022–2023 reserved for evaluation.
+
+| Model | Held-out MAE | Held-out RMSE | 95% predictive coverage |
+| --- | ---: | ---: | ---: |
+| Hierarchical negative binomial | 87.1 | 327.0 | 93.8% |
+| Last observation | 114.8 | 330.7 | — |
+| Ward training mean | 119.7 | 316.6 | — |
+
+The Bayesian model improves MAE over both baselines, but the ward mean has lower RMSE. The estimated annual multiplicative trend is 0.904 (95% credible interval 0.881–0.928). This describes registered cases, not a causal transmission effect. The extreme A-ward observation materially affects errors; see the sensitivity analysis in the full report.
+
+![Annual city-level registered malaria cases](outputs/figures/city_total_trend.svg)
+
+![Partially pooled ward relative burden](outputs/figures/ward_relative_burden.svg)
+
+**Research outputs:** [Full analysis](outputs/REPORT.md) · [Mechanistic parameter recovery](outputs/MECHANISTIC_BENCHMARK.md) · [Monthly exploratory fit](outputs/MONTHLY_REAL_FIT.md) · [Intervention scenarios](outputs/INTERVENTION_SCENARIOS.md)
+
+These are previously recorded results, not a newly rerun experiment.
+
 ## What is improved
 
 - real BMC dispensary registrations obtained by Praja Foundation through RTI;
